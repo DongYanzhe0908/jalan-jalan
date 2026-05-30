@@ -1,0 +1,4 @@
+node_modules/
+dist/
+server/submissions.json
+.DS_Store
